@@ -1,4 +1,4 @@
 Sidebar!
-* One
+* [One](google.com)
 * Two
 * Three
