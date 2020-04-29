@@ -71,7 +71,7 @@ The textSize to use on this url. This behaves similarly to the global textSize s
 
 The lineHeight to use on this url. This behaves similarly to the global lineHeight setting except it will only apply to this `CustomSetting`'s url.
 
-### "customFonts": Array<CustomFont>
+### "customFonts": Array\<CustomFont>
 
 **NOTE: The Custom Fonts feature is in beta, things may change or break in the future**
 
