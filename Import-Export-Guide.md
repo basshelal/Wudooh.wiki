@@ -3,7 +3,7 @@
   - ["font" : string](#font-string)
   - ["textSize": number](#textsize-number)
   - ["lineHeight": number](#lineheight-number)
-  - ["whitelisted": Array<string>](#whitelisted-array)
+  - ["whitelisted": Array\<string>](#whitelisted-arraystring)
   - ["customSettings": Array\<CustomSetting>](#customsettings-arraycustomsetting)
     - ["url": string](#url-string)
     - ["font": string](#font-string)
@@ -43,7 +43,7 @@ This represents the global text size or font size. This must be a number between
 
 This represents the global line height. This must be a number between 100 inclusive and 300 inclusive.
 
-### "whitelisted": Array<string>
+### "whitelisted": Array\<string>
 
 This represents the whitelisted hostnames. This is an array of the hostnames. The hostnames format differs depending on site, most will use the new apex hostname format such as `github.com` but some sites still use the classic `www` prefix such as `www.youtube.com`.
 
