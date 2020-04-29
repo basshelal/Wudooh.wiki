@@ -3,8 +3,7 @@ Welcome to the Wudooh Wiki!
 
 Here you will find resources and guides to help you with both using Wudooh and contributing to the project.
 
-* Description
-* Guides
-* Features
-* Frequently Asked Questions
-* Web Extensions APIs used
+* [Description](https://github.com/basshelal/Wudooh/wiki/Description)
+* [Guides](https://github.com/basshelal/Wudooh/wiki/Guides)
+* [Features](https://github.com/basshelal/Wudooh/wiki/Features)
+* [FAQ](https://github.com/basshelal/Wudooh/wiki/FAQ)
