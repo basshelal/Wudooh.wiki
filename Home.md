@@ -1,4 +1,3 @@
-# Wudooh
 
 Welcome to the Wudooh Wiki!
 
