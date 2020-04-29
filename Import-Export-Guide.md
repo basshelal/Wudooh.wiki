@@ -4,12 +4,12 @@
   - ["textSize": number](#textsize-number)
   - ["lineHeight": number](#lineheight-number)
   - ["whitelisted": Array<string>](#whitelisted-array)
-  - ["customSettings": Array<CustomSetting>](#customsettings-array)
+  - ["customSettings": Array\<CustomSetting>](#customsettings-arraycustomsetting)
     - ["url": string](#url-string)
     - ["font": string](#font-string)
     - ["textSize": number](#textsize-number-1)
     - ["lineHeight": string](#lineheight-string)
-  - ["customFonts": Array<CustomFont>](#customfonts-array)
+  - ["customFonts": Array\<CustomFont>](#customfonts-arraycustomfont)
     - ["fontName": string](#fontname-string)
     - ["url": string](#url-string-1)
     - ["localName": string](#localname-string)
@@ -49,7 +49,7 @@ This represents the whitelisted hostnames. This is an array of the hostnames. Th
 
 You can find out how Wudooh (and even your browser in general) sees the current document's hostname through Wudooh's interface in the website info section under "Line Height".
 
-### "customSettings": Array<CustomSetting>
+### "customSettings": Array\<CustomSetting>
 
 This represents the list of sites with custom settings or "site-specific settings". A `CustomSettings` object is as follows:
 
