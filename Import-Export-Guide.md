@@ -5,14 +5,14 @@
   - ["lineHeight": number](#lineheight-number)
   - ["whitelisted": Array<string>](#whitelisted-array)
   - ["customSettings": Array<CustomSetting>](#customsettings-array)
-    - ["url": string](#%22url%22-string)
-    - ["font": string](#%22font%22-string)
-    - ["textSize": number](#%22textsize%22-number-1)
-    - ["lineHeight": string](#%22lineheight%22-string)
-  - ["customFonts": Array<CustomFont>](#%22customfonts%22-arraycustomfont)
-    - ["fontName": string](#%22fontname%22-string)
-    - ["url": string](#%22url%22-string-1)
-    - ["localName": string](#%22localname%22-string)
+    - ["url": string](#url-string)
+    - ["font": string](#font-string)
+    - ["textSize": number](#textsize-number-1)
+    - ["lineHeight": string](#lineheight-string)
+  - ["customFonts": Array<CustomFont>](#customfonts-array)
+    - ["fontName": string](#fontname-string)
+    - ["url": string](#url-string-1)
+    - ["localName": string](#localname-string)
 
 
 Wudooh allows you to import and export your settings into and out of the extension.
