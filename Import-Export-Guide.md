@@ -14,6 +14,7 @@
     - ["url": string](#url-string-1)
     - ["localName": string](#localname-string)
 
+-------------------------------------------------------------------------------
 
 Wudooh allows you to import and export your settings into and out of the extension.
 
