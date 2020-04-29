@@ -1,4 +1,3 @@
-# What is Wudooh?
 
 Wudooh is a browser extension that allows users to change the way Arabic script text appears in their browser to add more clarity. It is first and foremost an **accessibility** tool.
 
