@@ -11,7 +11,7 @@
   - [Custom Fonts (Beta)](#custom-fonts-beta)
   - [Misc](#misc)
     - [Improved Update Performance and Behavior](#improved-update-performance-and-behavior)
-  - [Sleek Modern UI](#sleek-modern-ui)
+    - [Sleek Modern UI](#sleek-modern-ui)
     - [More Browsers](#more-browsers)
     - [Sliders go up to 300% (from 200%)](#sliders-go-up-to-300-from-200)
     - [Wiki](#wiki)
@@ -112,7 +112,7 @@ When changing a font on a page multiple times, the old algorithm would continue 
 
 The new algorithm now only changes the elements that have already been updated making text updates on large pages almost instant!
 
-## Sleek Modern UI
+### Sleek Modern UI
 
 Version 2.0 adds a sleek modern UI that is more pleasant on the eyes to use and see while still being simple and fast.
 
